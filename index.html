@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+  @theme{
+  --color-primary-gray: #353749;
+  --color-primary-blue: #0c1634;
+  --color-secondary-blue: #193071;
+  --color-secondary-gray: #b1b2b9;
+  --color-light-blue: #3990a9;
+  --color-primary-red:#CC1609;
+  --color-secondary-red:#CB5549;
+  --color-primary-cyan:#968B7C;
+  --color-secondary-white:#F9F9F9;
+
+  --shadow-primary: 0 4px 25px -4px rgba(0, 0, 0, 0.1);
+  --shadow-secondary: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -4px rgba(0, 0, 0, 0.1);
+
+  --breakpoint-xs: 375px;
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 576px;
+  --breakpoint-lg: 768px;
+  --breakpoint-xl: 1024px;
+  --breakpoint-2xl: 1320px;
+
+  --container-max-width: 1320px;
+  --container-padding-x: 1rem;
+}
+
+.container {
+    max-width: var(--container-max-width);
+    padding-left: var(--container-padding-x);
+    padding-right: var(--container-padding-x);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR SECTION -->
+
+  <nav class="py-7">
+  <div class="container flex items-center justify-between">
+    <div class="flex items-center gap-x-4">
+      <img src="logo.png" class="w-12 h-12 object-cover rounded-lg">
+      <h4 class="text-primary-red text-2xl font-semibold">FileWisely</h4>
+    </div>
+    <ul class="flex items-center gap-x-12">
+      <li class="text-lg font-semibold text-secondary-red cursor-pointer">About</li>
+      <li class="text-lg font-semibold text-secondary-red cursor-pointer">How it works</li>
+      <li class="text-lg font-semibold text-secondary-red cursor-pointer">Testimonial</li>
+    </ul>
+    <div class="flex items-center gap-x-2.5">
+      <button class="py-3 px-9 bg-primary-red text-white font-semibold rounded-lg border-2 border-transparent hover:bg-transparent hover:border-primary-red hover:text-primary-red transition duration-300 cursor-pointer">Register</button>
+      <button class="py-3 px-9 bg-primary-red text-white font-semibold rounded-lg border-2 border-transparent hover:bg-transparent hover:border-primary-red hover:text-primary-red transition duration-300 cursor-pointer">Sign In</button>
+    </div>
+  </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+
+ <section
+    style="background-image:url('hero-img.png') ; background-size: cover; background-position:inherit ; background-repeat: no-repeat;"
+    class="h-[851px] w-full ">
+    <div class="container flex flex-col gap-y-10 pt-[52px] items-start">
+      <div class="flex flex-col gap-y-5 ">
+        <h1 class="text-secondary-red text-[64px] font-bold leading-[130%] max-w-[690px]">Whoo Whoo here and we are ready
+        </h1>
+        <p class="text-primary-cyan text-[23px] font-normal leading-[150%] max-w-[779px]  ">
+          Al-powered help for claims, policy storage, and disaster readiness all in one secure vault.
+        </p>
+      </div>
+      <button
+        class="h-auto w-auto py-3 px-6 bg-primary-red border-[1px] border-transparent ease-in-out duration-300 rounded-lg hover:border-solid hover:border-primary-red hover:bg-transparent cursor-pointer text-base font-semibold hover:text-primary-red  text-white  ">
+        Get Early Access
+      </button>
+    </div>
+  </section>
+
+  <!-- VALUE SECTION -->
+
+  <section class="h-auto w-auto py-[140px]">
+    <div class="container flex flex-col gap-y-[60px] items-center">
+      <div class="flex flex-col gap-y-2.5 items-center ">
+        <h2 class="text-secondary-red text-[62px] font-bold leading-[140%]">Value Proposition
+        </h2>
+        <p class="text-primary-cyan text-[23px] font-normal leading-[164%] max-w-[590px] text-center">
+          Be prepared, stay organized, and make smarter decisions all in one secure platform.
+        </p>
+      </div>
+      <div class="flex flex-row gap-x-6 items-center  ">
+
+<div class="grid grid-cols-3 gap-6 items-stretch">
+  <div class="p-[30px] bg-secondary-white rounded-[30px] flex flex-col gap-y-5 h-full">
+    <img src="owl.svg" class="h-[60px] w-[60px] object-cover">
+    <div class="flex flex-col gap-y-2.5">
+      <h4 class="text-[28px] font-semibold text-black leading-[150%] capitalize">
+        Stay Ahead of Surprises
+      </h4>
+      <p class="text-primary-cyan font-normal leading-[150%] text-[22px]">
+        Prepare for the unexpected with a tool that keeps you protected.
+      </p>
+    </div>
+  </div>
+
+  <div class="p-[30px] bg-secondary-white rounded-[30px] flex flex-col gap-y-5 h-full">
+    <img src="owl.svg" class="h-[60px] w-[60px] object-cover">
+    <div class="flex flex-col gap-y-2.5">
+      <h4 class="text-[28px] font-semibold text-black leading-[150%] capitalize">
+        Keep Everything Organized
+      </h4>
+      <p class="text-primary-cyan font-normal leading-[164%] text-[22px]">
+        Securely store policies and critical info in one place.
+      </p>
+    </div>
+  </div>
+
+  <div class="p-[30px] bg-secondary-white rounded-[30px] flex flex-col gap-y-5 h-full">
+    <img src="owl.svg" class="h-[60px] w-[60px] object-cover">
+    <div class="flex flex-col gap-y-2.5">
+      <h4 class="text-[28px] font-semibold text-black leading-[150%] capitalize">
+        Gain The Upper Hand
+      </h4>
+      <p class="text-primary-cyan font-normal leading-[164%] text-[22px]">
+        Get insights that help you make smarter insurance decisions.
+      </p>
+      </div>
+    </div>
+  </div>
+</div>
+  </section>
+
+
+  <!-- FOOTER SECTION -->
+
+  <footer class="h-auto w-auto bg-secondary-red py-[27px] ">
+    <div class="container flex items-center justify-center ">
+      <p class="text-lg font-[510px] text-white leading-[164%] ">2025 MEGHA || All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
